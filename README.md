@@ -53,6 +53,7 @@ Any EPUB reader works. Here are some good ones:
 | [KOReader](https://koreader.rocks/) | Linux, Android, E-ink | Open source reader optimized for e-ink devices. Highly customizable. |
 | [Apple Books](https://www.apple.com/apple-books/) | macOS, iOS | Built into every Apple device. Handles EPUB well. |
 | [Foliate](https://johnfactotum.github.io/foliate/) | Linux | Clean, modern EPUB reader for GNOME. |
+| [Kerno](https://readkerno.com/) | Web (PWA), Edge, Firefox | Local-first browser reader for EPUB, PDF, FB2, MOBI, and CBZ. Works offline with no account, plus a built-in library of free public-domain classics. |
 
 ## What Is EPUB?
 
