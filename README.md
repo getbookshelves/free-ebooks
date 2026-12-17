@@ -73,6 +73,7 @@ Key advantages:
 - [The Best Free eBook Sources Nobody Talks About](https://medium.com/@theopenshelf/the-best-free-ebook-sources-nobody-talks-about-6a3b463b2352) — a deeper look at the sources listed here and how to get the most out of them
 - [The Best Free Horror Classics for Your E-Reader](https://openshelfbooks.substack.com/p/the-best-free-horror-classics-for) — 8 public domain horror books worth reading, all free
 - [EPUB vs Kindle Format: What You're Actually Missing](https://medium.com/@theopenshelf/epub-vs-kindle-format-what-youre-actually-missing-2e9c3d3b3302) — why open formats matter
+- [Open Book Translation Glossaries](https://github.com/Swanlament/open-book-translation-glossaries) — how to check names and recurring terms when translating public-domain EPUBs
 
 ## License
 
